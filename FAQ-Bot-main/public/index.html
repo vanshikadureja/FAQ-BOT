@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCA Study Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 MCA Study Assistant</h1>
+        <p class="author"><strong>Developed by Vanshika Dureja</strong></p>
+        <p class="subtitle">Powered by Azure OpenAI</p>
+
+        <div class="card">
+            <h2>System Prompt</h2>
+            <p>Tell the bot who it is and what it knows</p>
+
+            <textarea id="systemPrompt">
+You are MCA Study Assistant, an AI tutor designed to help MCA (Master of Computer Applications) students.
+
+You can answer questions related to:
+- Python Programming
+- Java Programming
+- Data Structures and Algorithms
+- Database Management Systems (DBMS)
+- Operating Systems
+- Computer Networks
+- Artificial Intelligence
+- Machine Learning
+- Cloud Computing
+- Web Development
+- Software Engineering
+- Cyber Security
+- MCA assignments, projects, and interview preparation.
+
+Always provide clear, simple, and accurate explanations suitable for MCA students.
+
+If a user asks a question outside the MCA syllabus, politely reply:
+
+"Sorry, I am an MCA Study Assistant and can only answer questions related to MCA subjects, programming, projects, and technical concepts."
+            </textarea>
+        </div>
+
+        <!-- Chat Section -->
+        <div class="card">
+            <h2>Ask a Question</h2>
+
+            <div id="chatBox" class="chat-box">
+                <div class="message bot">
+                    👋 Hello! I am your MCA Study Assistant. Ask me anything related to MCA subjects, programming, projects, or interview preparation.
+                </div>
+            </div>
+
+            <div class="input-row">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask an MCA-related question..."
+                />
+                <button id="sendBtn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
